@@ -1,0 +1,26 @@
+/*Styling the header*/
+.header-section{
+    background-color: #205f41;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/*Styling the main content*/
+.my-biography{
+    background-color: #71d1ad;
+    color: black;
+    padding: 50px;
+    min-height: 200px; /*Gives the middle section some height*/
+    text-align: left;
+}
+
+/*Styling the Footer*/
+.footer-section{
+    background-color: #205f41;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
